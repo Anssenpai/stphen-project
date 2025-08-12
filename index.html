@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stephen's Profile</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: #000;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        text-align: center;
+        overflow-x: hidden;
+    }
+    h1 {
+        font-weight: bold;
+        font-size: 2.2rem;
+        margin-bottom: 10px;
+        animation: fadeSlide 1.2s ease forwards;
+    }
+    p {
+        font-size: 1rem;
+        max-width: 600px;
+        line-height: 1.5;
+        animation: fadeSlide 1.5s ease forwards;
+        animation-delay: 0.3s;
+    }
+    img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-bottom: 20px;
+        border: 3px solid #fff;
+        animation: float 3s ease-in-out infinite;
+        box-shadow: 0 0 15px #fff;
+    }
+    .contact {
+        margin-top: 20px;
+        animation: fadeSlide 1.5s ease forwards;
+        animation-delay: 0.5s;
+    }
+    .contact a {
+        color: #00aaff;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    @keyframes fadeSlide {
+        0% {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    @keyframes float {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+        100% { transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<img src="photo.png" alt="Profile Photo">
+
+<h1>Hello, I'm Stephen</h1>
+<p>
+    I enjoy coding and exploring tips and tricks on social media.  
+    I also make the most out of useful websites and apps I find valuable, such as WhatsApp, Telegram, and Instagram.  
+    Additionally, I sell premium applications at very affordable prices while maintaining top quality.
+</p>
+
+<div class="contact">
+    <p>Email: <a href="mailto:xeondecamora@gmail.com">xeondecamora@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/38348836612" target="_blank">+383 48 836 612</a></p>
+</div>
+
+</body>
+</html>
